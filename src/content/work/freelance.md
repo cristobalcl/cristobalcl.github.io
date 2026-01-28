@@ -2,7 +2,7 @@
 company: "Freelance"
 role: "MLOps Engineer & DevOps"
 dateStart: "04/01/2021"
-dateEnd: "Current"
+dateEnd: "04/30/2024"
 ---
 
 * MLOps and DevOps for one of the top 10 pharmaceutical companies.

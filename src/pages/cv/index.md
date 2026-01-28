@@ -30,7 +30,15 @@ Software Engineer with more than 15 years of professional experience in designin
 
 ## Experience
 
-* Since Apr 2021 **Freelance**, *MLOps Engineer & DevOps*.
+* Since Feb 2025 **Welltech**, *DevOps & Infrastructure Engineer*.
+
+	+ CI/CD, internal tooling, and infrastructure.
+	+ Technologies: Python, Terraform, GitLab.
+* Jun 2024 - Dec 2024 **Iberia**, *Cloud Engineer*.
+
+	+ Migrations from on-prem to AWS cloud.
+	+ Technologies: AWS, Terraform, GitHub.
+* Apr 2021 - Apr 2024 **Freelance**, *MLOps Engineer & DevOps*.
 
 	+ MLOps and DevOps for one of the top 10 pharmaceutical companies.
 	+ Admin DKube/Kubeflow/Kubernetes infrastructure.

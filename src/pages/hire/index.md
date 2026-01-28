@@ -4,7 +4,7 @@ description: "Services and how to hire"
 layout: "../../layouts/HireLayout.astro"
 ---
 
-Currently working as a freelancer and consultant.
+Currently working at Welltech as a DevOps and Infrastructure Engineer.
 
 ## Services
 

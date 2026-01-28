@@ -2,7 +2,6 @@
 title: "TokenTracker.Sh"
 description: "Easily track your low-cap crypto tokens in Google Sheets"
 date: "Mar 25 2024"
-webURL: "https://www.tokentracker.sh/"
 ---
 
 SaaS created using Python, FastAPI, and NextJS.

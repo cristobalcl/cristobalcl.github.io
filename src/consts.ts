@@ -10,7 +10,7 @@ export const SITE: Site = {
 
 export const HOME: Metadata = {
   TITLE: "Home",
-  DESCRIPTION: "Personal web of Cristóbal Carnero Liñán, freelance Software Engineer. Backend developer, DevOps, MLOps, AI. Python, Django, FastAPI, AWS, Terraform.",
+  DESCRIPTION: "Personal web of Cristóbal Carnero Liñán, Software Engineer. Backend developer, DevOps, MLOps, AI. Python, Django, FastAPI, AWS, Terraform.",
 };
 
 export const BLOG: Metadata = {

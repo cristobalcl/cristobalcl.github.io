@@ -1,10 +1,10 @@
 ---
-company: "Bettergy (VATIA Energía)"
+company: "VATIA Energía"
 role: "Software Engineering Manager"
-dateStart: "03/16/2018"
-dateEnd: "07/01/2019"
+dateStart: "01/01/2015"
+dateEnd: "12/31/2017"
 ---
 
-* Responsible to design and develop a web platform for automatic *Virtual Energetic Audit* and *Energetic Benchmarking*.
-* Develop key parts of the system: Node.js APIs, background tasks using Celery for monitoring, and data analysis/reporting with Pandas and Matplotlib.
-* Responsible for recruiting technical staff: write job descriptions, qualify resumes, interview candidates and provide assessments.
+* Led the design and development of a web platform for automatic *Virtual Energetic Audit* and *Energetic Benchmarking*.
+* Built key parts of the system, including Node.js APIs, Celery background tasks for monitoring, and data analysis and reporting with Pandas and Matplotlib.
+* Supported team growth through technical hiring, including job descriptions, resume screening, interviews, and candidate assessment.

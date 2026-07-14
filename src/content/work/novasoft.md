@@ -5,6 +5,6 @@ dateStart: "01/01/2005"
 dateEnd: "01/01/2006"
 ---
 
-* Educational video games in Flash.
-* Started in a one month scholarship, but then the company hired me for a longer project.
-* Technologies: Flash, ActionScript, HTML, Javascript.
+* Developed software and web features for educational projects, including Flash-based video games.
+* Started through a one-month scholarship and was then hired to continue contributing to the project.
+* Technologies: Flash, ActionScript, HTML, JavaScript.

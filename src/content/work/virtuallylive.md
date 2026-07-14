@@ -5,9 +5,9 @@ dateStart: "02/26/2018"
 dateEnd: "11/05/2018"
 ---
 
-* Responsible for designing full real-time data pipeline architecture from the ingestion of telemetry from live events (Formula E), processing, and serve the output stream data to mobile games at scale.
-* Implement the key parts of the architecture in Python using technologies like ZeroMQ, Kafka and Tornado.
-* Work closely with Data Science team to provide a stream processing framework using Apache Heron for their needs.
-* Deployment of a Kubernetes cluster in AWS using Ansible (before EKS existed), including hosted applications using Helm, and continuos integration with Jenkins.
-* Contributions to open source project Apache Heron in order to fix deployment to Kubernetes and complete its documentation.
-* Work with R&D department designing and developing a prototype for a real time computer vision app using deep learning with Keras.
+* Designed a real-time data pipeline for Formula E telemetry, from event ingestion and stream processing to delivery of live data for mobile games at scale.
+* Implemented key parts of the platform in Python using ZeroMQ, Kafka, and Tornado.
+* Worked closely with Data Science teams to support stream processing use cases with Apache Heron.
+* Deployed a Kubernetes cluster in AWS using Ansible before EKS existed, including hosted applications with Helm and CI workflows with Jenkins.
+* Contributed fixes and documentation to Apache Heron to improve Kubernetes deployment support.
+* Collaborated with the R&D team on a real-time computer vision prototype using deep learning with Keras.

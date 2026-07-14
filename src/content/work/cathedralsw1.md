@@ -5,7 +5,7 @@ dateStart: "11/06/2018"
 dateEnd: "03/26/2021"
 ---
 
-* Build solutions for one of the biggest management consulting firms in the world.
-* Backend services for web applications using Django REST Framework for API, Celery for background tasks, and Django Channels for notifications.
-* Work with Data Science team to design and implement cloud architecture solutions in both AWS & Azure, using Terraform.
-* Implement continuous integration with different stacks: CircleCI, Azure DevOps, Docker, Helm, and Kubernetes.
+* Delivered backend, data, and DevOps work for projects serving one of the world's largest management consulting firms.
+* Built backend services for web applications using Django REST Framework, Celery for background processing, and Django Channels for notifications and real-time features.
+* Worked with Data Science teams to design and implement cloud architecture in AWS with Terraform, and contributed separately to architecture work on Azure.
+* Implemented CI/CD workflows across multiple stacks using CircleCI, Azure DevOps, Docker, Helm, and Kubernetes.
